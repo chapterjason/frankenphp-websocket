@@ -68,7 +68,7 @@ services:
       - "21443:443"
 
   browser:
-    image: mcr.microsoft.com/playwright:v1.65.1-noble
+    image: mcr.microsoft.com/playwright:v1.65.2-noble
     profiles: ["browser"]
     working_dir: /e2e/browser
     command: sh -c "npm install --no-audit --no-fund --no-package-lock && npx playwright test"
